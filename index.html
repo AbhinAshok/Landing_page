@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wild Roast Coffee | Cozy Neighborhood Cafe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="top-nav">
+        <p class="brand">Wild Roast Coffee</p>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <section class="hero-content">
+        <p class="tagline">Neighborhood warmth in every cup</p>
+        <h1>Your cozy corner for handcrafted coffee and good conversation.</h1>
+        <p>
+          Welcome to Wild Roast Coffee, where rich aromas, rustic charm, and friendly faces make every visit feel like home.
+        </p>
+        <a href="#menu" class="cta">Explore the Menu</a>
+      </section>
+    </header>
+
+    <main>
+      <section id="menu" class="section menu">
+        <h2>Simple Menu</h2>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <h3>Espresso Classics</h3>
+            <ul>
+              <li><span>Americano</span><span>$3.50</span></li>
+              <li><span>Cappuccino</span><span>$4.25</span></li>
+              <li><span>Latte</span><span>$4.75</span></li>
+            </ul>
+          </article>
+
+          <article class="menu-card">
+            <h3>Seasonal Favorites</h3>
+            <ul>
+              <li><span>Maple Cinnamon Latte</span><span>$5.25</span></li>
+              <li><span>Honey Oat Cold Brew</span><span>$5.00</span></li>
+              <li><span>Mocha Roast</span><span>$5.50</span></li>
+            </ul>
+          </article>
+
+          <article class="menu-card">
+            <h3>Bakery Bites</h3>
+            <ul>
+              <li><span>Butter Croissant</span><span>$3.00</span></li>
+              <li><span>Blueberry Muffin</span><span>$3.25</span></li>
+              <li><span>Banana Bread Slice</span><span>$3.50</span></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <h2>Contact Us</h2>
+        <p>Have a question, catering request, or just want to say hello? We’d love to hear from you.</p>
+
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
